@@ -45,6 +45,14 @@ The F1-score combines precision and recall into a single metric, making it usefu
 
 *Note: The reported F1-score should be associated with the relevant evaluation dataset and class definition. Add accuracy, precision, and recall values only after verifying them from your actual model results.*
 
+Main functionality
+1. Data preprocessing: Cleans and prepares customer demographic, account and service information.
+2. Feature engineering: Prepares relevant customer attributes for predictive modelling.
+3. Model training: Uses XGBoost to identify patterns associated with customer churn.
+4. Model evaluation: Evaluates classification performance using precision, recall and F1-score.
+5. Interactive predictions: Uses Streamlit to provide a user-friendly prediction interface.
+6. Business application: Helps businesses identify potentially at-risk customers and prioritize retention efforts.
+
 ## 💡 Business Applications
 
 - Identify customers who may discontinue their subscriptions.
